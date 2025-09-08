@@ -12,9 +12,6 @@
     <a href="mailto:emadn87.dev@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email me"></a>
   </p>
 </div>
-
-<hr style="height:1px;border:none;color:#ccc;background-color:#ccc;">
-
 <div align="center">
   <h2 style="border-bottom: 2px solid #777; padding-bottom: 10px;">🃏 Tech Stack 🃏</h2>
   <p>
