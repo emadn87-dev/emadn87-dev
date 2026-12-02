@@ -8,7 +8,6 @@
 👋 I'm Emad<br>💻 I bring ideas to life on the web with HTML, CSS & JavaScript.<br>🤝 I love collaborating with others and contributing to open-source.
 
   <p>
-    <a href="https://x.com/emadn1387" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" alt="Follow me on X"></a>
     <a href="mailto:emadn87.dev@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email me"></a>
   </p>
 </div>
